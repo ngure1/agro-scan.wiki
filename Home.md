@@ -15,4 +15,4 @@ This project is an AI-powered mobile application that helps farmers detect tomat
 - 📜 [Research Report](https://github.com/ngure1/agro-scan-docs/blob/main/ResearchReport.pdf)
 
 ## 💡 How to Get Started
-👉 [Getting Started Guide](./Getting-Started.md)
+👉 [Getting Started Guide](./Getting-Started)
