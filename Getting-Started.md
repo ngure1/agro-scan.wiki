@@ -39,3 +39,57 @@ class Urls{
 ```bash
 flutter run
 ```
+---
+
+# Getting Started - Backend (Django DRF) ⚙️
+
+This guide will help you set up the **Django REST Framework (DRF) backend** for the AI-Powered Tomato Disease Detection App.
+
+## 📌 Prerequisites
+Ensure you have the following installed:
+- [Python 3.8+](https://www.python.org/downloads/)
+- [pip](https://pip.pypa.io/en/stable/installation/)
+- [Virtualenv](https://virtualenv.pypa.io/en/latest/)
+- [PostgreSQL (optional)](https://www.postgresql.org/)
+- [Git](https://git-scm.com/downloads) (for cloning the repository)
+
+---
+
+## 🔧 Installation Steps
+
+### 1️⃣ **Clone the Repository**
+```bash
+git clone https://github.com/Macharia-Maurice/agro-scan-backend.git
+cd agro-scan-backend
+```
+
+### 2️⃣ **Create a Virtual Environment**
+```bash
+python -m venv env
+source env/bin/activate  # On Windows, use: env\Scripts\activate
+```
+### 3️⃣ **Install Dependencies**
+```bash
+pip install -r requirements.txt
+```
+### 4️⃣ **Apply Migrations**
+```bash
+python manage.py migrate
+```
+### 5️⃣ **Run the Server**
+```bash
+python manage.py runserver
+```
+The backend will be accessible at:
+```bash
+http://127.0.0.1:8000/
+```
+
+## 📡 API Endpoints
+
+| Method  | Endpoint          | Description                         |
+|---------|------------------|--------------------------------------|
+| `POST`  | `/api/analyze/`   | Upload an image for AI diagnosis    |
+| `GET`   | `/api/diseases/`  | Fetch list of known diseases        |
+
+
